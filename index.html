@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- this is my tag -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Timbul Portfolio website</title>
+    
+</head>
+<body>
+    <header>
+        <!-- desktop nav bar -->
+        <nav class="desktopNav">
+            <h1 class="logo">TimbuL</h1> 
+            <ul>
+                <li><a href="#home" class="home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                 <i class="fa-solid fa-bars"></i>
+                </a>
+            </ul> 
+        </nav>
+
+        <!-- mobile nav bar -->
+        <div class="mobileNav" id="mobileNav">
+
+                <a href="#home" onclick="hideMobileNav()"
+                class="active">Home</a>
+
+                <a onclick="hideMobileNav()" href="#about">About</a>
+
+                <a onclick="hideMobileNav()" href="#skills">Skills</a>
+
+                <a onclick="hideMobileNav()" href="#projects">Projects</a>
+
+                <a onclick="hideMobileNav()" href="#contacts">Contacts</a>
+                
+            </div>
+    </header>
+
+    <main>
+       
+        <!------------home section ----------------->
+        <section id="home" class="home">
+            <div>
+                <h2>Website Developer</h2>
+                <p>Building innovative digital solutions with passion and precision. Let's create some thing amazing together!</p>
+            </div>
+        </section>
+
+        <!-----------about section------------------> 
+        <section id="about"  class="aboutMe">
+
+            <h2 class="header">About me</h2>
+
+            <div class="bio">
+                <div class="profile">
+                    <img src="/images/profiles/resumeProfile.JPG" alt="">
+                </div>
+                <div>
+                    <article>
+                        <h2 class="myName">
+                         I'm
+                         <span>Christian M. Dalida</span>
+                        </h2>
+                        <p>
+                         fullstack web developer with a love for crafting innovative solutions and visually stunning experiencies. with a keen eye for details and a drive fir excellence, i bring ideas into life throght code,design and creativity. Explore my portfolio to see how i blend technology and artisitry to create impactful projects that leave a lasting impression 
+                        </p>
+                </article>
+                </div>
+                <!-- need to add download resume button -->
+            </div>
+            
+        </section>
+
+        <!------------skills section-------------- -->
+        <section id="skills" class="skills">
+
+            <h2 class="header">Skills</h2>
+
+            <div class="skillContainer">   
+                <!--html logo  -->
+                 <div class="card">
+                    <img class="html" src="/images/skillLogos/html.png" alt="">
+                </div>
+
+                <!-- css logo -->
+                 <div class="card">
+                    <img class="css" src="/images/skillLogos/css.png" alt="">
+                 </div>
+
+                 <!-- tailwind logo -->
+                 <div class="card">
+                    <img class="tailwind" src="/images/skillLogos/tailwindCss.png" alt="">
+                 </div>
+
+                 <!-- bootstrap  logo-->
+                 <div class="card">
+                    <img class="bootstrap" src="/images/skillLogos/bootstrap.jpg" alt="">
+                 </div>
+
+                 <!-- javaScript logo -->
+                  <div class="card">
+                    <img class="javaScript" src="/images/skillLogos/js.png" alt="">
+                 </div>
+
+                 <!-- react.js logo -->
+                 <div class="card">
+                    <img class="react" src="/images/skillLogos/react.js.png" alt="">
+                 </div>
+
+                 <!-- node.js logo -->
+                  <div class="card">
+                    <img class="node" src="/images/skillLogos/nod.js.png" alt="">
+                 </div>
+
+                 <!-- express.js logo -->
+                 <div class="card express">
+                    <img src="/images/skillLogos/express.js.png" alt="">
+                 </div>
+
+                 <!-- mongoDB logo -->
+                 <div class="card ">
+                    <img class="mongoDB" src="/images/skillLogos/mongoDB.png" alt="">
+                 </div>
+                 
+            </div>
+        </section>
+
+        <!-----------project section-------------- -->
+         <section id="projects" class="projects">
+
+            <h2 class="header">Projects</h2>
+
+            <div class="projectsContainer">
+
+                <!-- sample 1 -->
+                <div class="card">
+                <img src="/images/projects/sample1.png" alt="">
+                </div>
+
+                <!-- sample 2 -->
+                <div class="card">
+                <img src="/images/projects/sample2.png" alt="">
+                </div>
+
+                <!-- sample 3 -->
+                <div class="card">
+                <img src="/images/projects/sample3.png" alt="">
+                </div>
+                
+                <!-- sample 4 -->
+               <div class="card">
+                <img src="/images/projects/myHome.png" alt="">
+               </div> 
+
+               <!-- sample 5 -->
+               <div class="card">
+                <img src="/images//projects/mySkills.png" alt="">
+               </div>
+            </div>
+         </section>
+
+        <!-- Contact section -->
+         <section id="contacts" class="contacts">
+
+            <h2 class="header">Contacts</h2>
+
+            <div class="contactsContainer">
+
+                <div class="contactsIcons">
+                    <a href=""><i class="fa-solid fa-envelope"></i>cdalida716@gmail.com</a>
+                    <span>
+                        <i class="fa-solid fa-phone"></i>09463750725
+                    </span>
+                    <a href=""><i class="fa-brands fa-facebook-messenger"></i>Da_da</a>
+                    
+                    
+                </div>
+                <!-- message box form is under constraction -->
+                <!-- <div class="messageBox">
+                    <form action="">
+                        <div class="card">
+                            <input type="text" placeholder="Enter you name">
+                            <input type="text" placeholder="Enter your email">
+                            <input type="text" placeholder="Enter your subject">
+                            <textarea name="" id="" placeholder="Enter your text"></textarea>
+                            <button type="submit">Submit</button>
+                        </div>                     
+                    </form>
+                </div> -->
+            </div>
+         </section>
+    <footer>
+             <div class="social">
+                <a href="">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+            </div>
+
+            <p>This web was develop by : 
+                <span>Christian M. Dalida</span>
+            </p>
+            <div class="timbulLogo">
+                <a href="#home"><h2>T</h2></a>
+            </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
